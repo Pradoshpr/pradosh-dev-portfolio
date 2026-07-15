@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Pradosh Ranjan Panda | Fullstack GenAI Developer",
+  title: "Pradosh Ranjan Panda | GenAI Developer",
   description: "Portfolio of Pradosh Ranjan Panda — Fullstack GenAI Developer with 7+ years at Accenture. Specializing in Next.js, React, Node.js, and Generative AI.",
 };
 
